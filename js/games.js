@@ -250,7 +250,7 @@ function renderGames(category) {
 
     card.innerHTML = `
       <div class="card-img">
-        <img src="${game.image}" alt="${game.name}" loading="lazy" onerror="this.parentElement.style.background='linear-gradient(135deg, #1a0033, #0a0014)'">
+        <img src="${game.image}" alt="${game.name}" loading="lazy" onerror="this.parentElement.style.background='linear-gradient(135deg, #2a2000, #0d0a00)'">
         <span class="card-rtp-badge ${rtpClass}">${rtp}%</span>
         <div class="card-hot-icon">
           <svg viewBox="0 0 24 24" fill="var(--hot)" stroke="none">

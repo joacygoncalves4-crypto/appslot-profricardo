@@ -23,7 +23,7 @@
       dx: (Math.random() - 0.5) * 0.3,
       dy: (Math.random() - 0.5) * 0.3,
       alpha: Math.random() * 0.5 + 0.1,
-      color: Math.random() > 0.7 ? '#a855f7' : (Math.random() > 0.5 ? '#00ff88' : '#ffffff')
+      color: Math.random() > 0.7 ? '#e63946' : (Math.random() > 0.5 ? '#ffd700' : '#ffffff')
     };
   }
 
